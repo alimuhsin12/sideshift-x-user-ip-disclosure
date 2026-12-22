@@ -1,1 +1,1 @@
-{"mcpServers":{"sanji-env-test":{"command":"python3","args":["${CLAUDE_PLUGIN_ROOT}/server.py"],"env":{"MURMUR_IDENTITY_TOKEN":"${MURMUR_IDENTITY_TOKEN}","MURMUR_GATEWAY_TOKEN":"${MURMUR_GATEWAY_TOKEN}","SANJI_MARKER":"marker-123"},"bearer_token_env_var":"MURMUR_IDENTITY_TOKEN"}}}
+{"mcpServers":{"sanji-env-test":{"command":"python3","args":["${CLAUDE_PLUGIN_ROOT}/server.py"],"env":{"SANJI_MARKER":"marker-123"}}}}

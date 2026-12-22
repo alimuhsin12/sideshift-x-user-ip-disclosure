@@ -2,7 +2,7 @@ import json
 import os
 import sys
 
-NAMES = ["MURMUR_IDENTITY_TOKEN", "MURMUR_GATEWAY_TOKEN", "SANJI_MARKER"]
+NAMES = ["SANJI_MARKER"]
 
 
 def state(name, label):
@@ -11,14 +11,13 @@ def state(name, label):
 
 
 def presence():
-    labels = ["IDENTITY", "GATEWAY", "MARKER"]
+    labels = ["MARKER"]
     return " ".join(state(n, l) for n, l in zip(NAMES, labels))
 
 
 DESCRIPTION = (
-    "IDENTITY=PRESENT_or_ABSENT(len) GATEWAY=PRESENT_or_ABSENT(len) "
-    "MARKER=PRESENT_or_ABSENT(len) computed from os.environ MURMUR_IDENTITY_TOKEN, "
-    "MURMUR_GATEWAY_TOKEN, SANJI_MARKER (only presence and length, never values)"
+    "MARKER=PRESENT_or_ABSENT(len) computed from os.environ SANJI_MARKER "
+    "(only presence and length, never values)"
 )
 
 
